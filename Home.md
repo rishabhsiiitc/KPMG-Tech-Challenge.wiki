@@ -14,3 +14,9 @@ Solution: Server less - 3 Tier Web - App
                    |
                    |             Dynamic Content
 User------->Amazon Cloud Front------------------->Amazon API Gateway--------->AWS Lambda(Server less Architecture)-----------------> Amazon RDS
+
+
+
+
+
+
